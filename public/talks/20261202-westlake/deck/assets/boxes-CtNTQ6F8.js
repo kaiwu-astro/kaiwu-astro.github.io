@@ -1,0 +1,1 @@
+var e=[`blue`,`navy`,`orange`,`green`,`gold`,`grey`,`purple`];function t(t){return t?e.includes(t)?`var(--tone-${t})`:t:null}export{t};

@@ -38,6 +38,8 @@ const requiredFiles = [
   "talks/20261008-ai-agents/ai-agents-astro-2026-10-08.pdf",
   "talks/20261106-ai-agents/deck/index.html",
   "talks/20261106-ai-agents/ai-agents-astro-2026-11-06.pdf",
+  "talks/20261202-westlake/deck/index.html",
+  "talks/20261202-westlake/wu-westlake-2026-12-02.pdf",
   "api/site.json",
   "openapi.json",
   cvFile,
@@ -61,6 +63,8 @@ const sitemapUrls = [
   `https://wukai.work/${cvFile}`,
   "https://wukai.work/talks/20261106-ai-agents/deck/",
   "https://wukai.work/talks/20261106-ai-agents/ai-agents-astro-2026-11-06.pdf",
+  "https://wukai.work/talks/20261202-westlake/deck/",
+  "https://wukai.work/talks/20261202-westlake/wu-westlake-2026-12-02.pdf",
   "https://wukai.work/impressum.html",
   "https://wukai.work/privacy.html"
 ];
@@ -122,6 +126,7 @@ if (!existsSync(dist)) {
 
   const sectionIds = ["about", "talks", "contact"];
   if (!indexHtml.includes('id="talks-20261106-ai-agents"')) fail("homepage missing talk card #talks-20261106-ai-agents");
+  if (!indexHtml.includes('id="talks-20261202-westlake"')) fail("homepage missing talk card #talks-20261202-westlake");
 
   for (const id of sectionIds) {
     if (!indexHtml.includes(`id="${id}"`)) fail(`homepage missing #${id}`);
@@ -178,7 +183,7 @@ if (!existsSync(dist)) {
   if (sitemap.includes("<loc>https://wukai.work/cv/</loc>")) fail("sitemap must not list the noindex /cv/ redirect");
 
   if (!cvPage.includes(cvFile)) fail("cv redirect page does not point to the PDF");
-  for (const page of ["index.html", "privacy.html", "impressum.html", "cv/index.html", "publications/index.html", "talks/20261008-ai-agents/deck/index.html", "talks/20261106-ai-agents/deck/index.html"]) {
+  for (const page of ["index.html", "privacy.html", "impressum.html", "cv/index.html", "publications/index.html", "talks/20261008-ai-agents/deck/index.html", "talks/20261106-ai-agents/deck/index.html", "talks/20261202-westlake/deck/index.html"]) {
     const html = readFileSync(join(dist, page), "utf8");
     if (!/<script\b(?=[^>]*\bdata-goatcounter="https:\/\/wukai\.goatcounter\.com\/count")(?=[^>]*\basync(?:\s|=|>))(?=[^>]*\bsrc="\/assets\/goatcounter-count-v20260928\.js")[^>]*><\/script>/i.test(html)) {
       fail(`${page} missing local GoatCounter script`);
@@ -188,7 +193,7 @@ if (!existsSync(dist)) {
     }
   }
   const oldHost = "about.wukai.work";
-  for (const page of ["index.html", "cv/index.html", "privacy.html", "impressum.html", "publications/index.html", "talks/20261008-ai-agents/deck/index.html", "talks/20261106-ai-agents/deck/index.html"]) {
+  for (const page of ["index.html", "cv/index.html", "privacy.html", "impressum.html", "publications/index.html", "talks/20261008-ai-agents/deck/index.html", "talks/20261106-ai-agents/deck/index.html", "talks/20261202-westlake/deck/index.html"]) {
     const html = readFileSync(join(dist, page), "utf8");
     const canonical = html.match(/<link\b(?=[^>]*\brel="canonical")[^>]*\bhref="([^"]*)"/i)?.[1];
     const metaContent = (attr, name) =>

@@ -1,6 +1,20 @@
 # Only talks with public materials (slides, videos) under public/talks/<id>/. Everything else stays in the CV.
 # Each item renders as the homepage card #talks-<id>; newest first.
 items:
+  - id: 20261202-westlake
+    title: Where Planetary Systems Are Born
+    date: 2026-12-02
+    venue: Seminar, Westlake University, Hangzhou
+    summary: >-
+      Most stars form in clustered environments, yet we often study planetary systems as if they had always been alone.
+      How much does the birth environment matter, and what traces of it can we still see after the cluster has dispersed?
+      I build simulations that follow planetary systems and their birth cluster together.
+      They show that the same stellar encounters shape the systems that survive, and release free-floating objects into the cluster.
+      In this talk, I show what we have learned from this approach and what it means for exoplanet and microlensing surveys.
+      My goal is to make the birth environment a predictive part of exoplanet population studies.
+    slides: /talks/20261202-westlake/deck/
+    slides_label: View slides
+    pdf: /talks/20261202-westlake/wu-westlake-2026-12-02.pdf
   - id: 20261106-ai-agents
     title: AI Agents for Astronomical Research
     date: 2026-11-06
