@@ -104,7 +104,7 @@ section: Roman
 layout: raw
 title: What this means for microlensing and Roman
 ref: 'Roman FFP yield forecast: Sumi+2023 · launch: NASA'
-`,note:``,title:`What this means for microlensing and Roman`,index:16,noteHTML:``,images:[`/assets/roman-crop.jpg`,`/assets/ffp-pipeline-crop.png`],raw:``,frontmatter:Mn,filepath:``,start:283,sourceIndex:16,id:16,no:17},__clicksContext:null,__preloaded:!1}),Pn=m({id:`N2`,group:`Dense clusters`,layout:`raw`,title:`Million-star direct N-body already runs: DRAGON-III`,ref:`Wu+2025, arXiv:2510.03933`}),Fn=h({get layout(){return Pn.layout},get transition(){return Pn.transition},get class(){return Pn.class},get clicks(){return Pn.clicks},get name(){return Pn.name},get preload(){return Pn.preload},slide:{content:``,revision:`9ivm87`,frontmatterRaw:`id: N2
+`,note:``,title:`What this means for microlensing and Roman`,index:16,noteHTML:``,images:[`/assets/roman-crop.jpg`,`/assets/ffp-pipeline-crop.png`],raw:``,frontmatter:Mn,filepath:``,start:283,sourceIndex:16,id:16,no:17},__clicksContext:null,__preloaded:!1}),Pn=m({id:`N2`,group:`Dense clusters`,layout:`raw`,title:`Million-star direct N-body already runs: DRAGON-III`,ref:`Wu+2025, arXiv:2510.03933 · 300 Myr: ongoing runs, 2026`}),Fn=h({get layout(){return Pn.layout},get transition(){return Pn.transition},get class(){return Pn.class},get clicks(){return Pn.clicks},get name(){return Pn.name},get preload(){return Pn.preload},slide:{content:``,revision:`9ivm87`,frontmatterRaw:`id: N2
 group: Dense clusters
 layout: raw
 title: 'Million-star direct N-body already runs: DRAGON-III'
