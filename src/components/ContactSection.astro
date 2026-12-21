@@ -17,8 +17,9 @@ const mapHref = "https://www.openstreetmap.org/way/42765516";
 
   <p class="about-text">
     Reach me at Heidelberg University or by email:
-    <a href={`mailto:${emails[0]}`} class="contact-window-link">{emails[0]} (preferred)</a>;
-    <a href={`mailto:${emails[1]}`} class="contact-window-link">{emails[1]}</a>.
+    {emails.map((email, i) => (
+      <>{i > 0 && "; "}<a href={`mailto:${email}`} class="contact-window-link">{email}{emails.length > 1 && i === 0 && " (preferred)"}</a></>
+    ))}.
   </p>
 
   <section class="location-box">
